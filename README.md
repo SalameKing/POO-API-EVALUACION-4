@@ -1,12 +1,12 @@
-# POO-API-EVALUACION-4
-# Proyecto: API JSONPlaceholder
+# Proyecto: API JSONPlaceholder - Evaluación 4
 
-Estudiante: Benjamin Monsalve
-Institución: INACAP
+Estudiante: Benjamin Eduardo Monsalve Farfal
+Institución: INACAP Temuco
 Carrera: Ingeniería en Ciberseguridad
 Profesor: Erick Bailey
 Sección: IEC-N2-C2
-Evaluación 04 — Programación Orientada a Objetos
+Evaluación 04 — Programación Orientada a Objeto Seguro 
+TI3021
 
 Proyecto desarrollado en Python para practicar peticiones HTTP
 (flujo CRUD) contra [JSONPlaceholder](https://jsonplaceholder.typicode.com/),
@@ -55,10 +55,10 @@ Cada recurso tiene un submenú con las cinco operaciones CRUD:
 | todos | `/todos` | ✅ | ✅ | ✅ | ✅ | ✅ |
 | users | `/users` | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-Rangos de ID utilizados (según la API): posts 1-100, comments 1-500,
+Rangos de ID utilizados según la API: posts 1-100, comments 1-500,
 albums 1-100, photos 1-5000, todos 1-200, users 1-10.
 
-## Requisitos
+## Requisitos previos
 
 - Python 3
 - `requests`
@@ -72,8 +72,7 @@ Desde la carpeta del proyecto:
 python main.py
 ```
 
-Si el sistema no tiene `pip` disponible, hay crea un entorno virtual e instala las dependencias:
-
+Comandos por si el usuario no tiene "pip" instalado
 ```bash
 python -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
@@ -99,7 +98,7 @@ python -m venv .venv
 - **Fallos de conexión:** los errores de red, timeout y otros fallos de
   solicitud se capturan y se muestra un mensaje comprensible.
 
-## Notas importantes
+## Notas importantes a considerar
 
 - JSONPlaceholder es una API de demostración: `POST`, `PUT` y `DELETE`
   devuelven respuestas de ejemplo, pero los cambios no se guardan
