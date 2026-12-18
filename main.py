@@ -7,8 +7,10 @@ Ejecutar desde la carpeta del proyecto:
 
     python main.py
 
-Requisitos:
+Requisito importante:
     python -m pip install requests prettytable
+
+Por si no funciona: Ejecutar desde la terminal con el comando "Python main.py"
 """
 
 from presentación import menu_api
