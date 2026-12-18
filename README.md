@@ -72,7 +72,7 @@ Desde la carpeta del proyecto:
 python main.py
 ```
 
-Si tu sistema no tiene `pip` disponible, crea un entorno virtual e instala las dependencias:
+Si el sistema no tiene `pip` disponible, hay crea un entorno virtual e instala las dependencias:
 
 ```bash
 python -m venv .venv
@@ -80,13 +80,6 @@ python -m venv .venv
 .venv/bin/python main.py
 ```
 
-En Windows:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe main.py
-```
 
 ## Validaciones implementadas
 
