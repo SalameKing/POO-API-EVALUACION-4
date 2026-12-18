@@ -10,7 +10,7 @@ Evaluación 04 — Programación Orientada a Objetos
 
 Proyecto desarrollado en Python para practicar peticiones HTTP
 (flujo CRUD) contra [JSONPlaceholder](https://jsonplaceholder.typicode.com/),
-una API pública de prueba.
+
 
 ## Estructura del proyecto
 
